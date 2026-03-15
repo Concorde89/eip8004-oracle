@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.production
+
+# Cache files (generated at runtime)
+cache.json
+solana-cache.json
+lottery.json
+
+# Keypairs and credentials
+*.json.key
+*-keypair.json
+solana-lottery.json
+credentials/
+
+# Logs
+*.log
+logs/
+
+# PM2
+.pm2/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Notification files (runtime)
+lottery-notification.txt

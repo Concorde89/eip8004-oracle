@@ -1,0 +1,32 @@
+{
+  "name": "eip8004-oracle",
+  "version": "1.0.0",
+  "description": "EIP-8004 Agent Registry Oracle for AIB chain and public API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "eip-8004",
+    "oracle",
+    "agents",
+    "ethereum",
+    "base",
+    "aib"
+  ],
+  "author": "AutoIncentive",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.6",
+    "@solana/web3.js": "^1.98.4",
+    "@x402/evm": "^2.6.0",
+    "8004-solana": "^0.7.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.2.1",
+    "node-cron": "^3.0.3",
+    "viem": "^2.23.3",
+    "x402": "^1.1.0"
+  }
+}
